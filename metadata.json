@@ -1,0 +1,6 @@
+{
+  "name": "Shell Kings",
+  "description": "A premium online multiplayer Indian board game inspired by Chowka Bara with real-time gameplay and smooth animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

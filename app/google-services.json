@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "641883963152",
+    "project_id": "ludoo-2adb1",
+    "storage_bucket": "ludoo-2adb1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641883963152:android:5299dcdc498514fdf2af95",
+        "android_client_info": {
+          "package_name": "com.aistudio.shellkings.qwerty"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "641883963152-g4m00rq9q2j7vbiua6cv5i9j8uat4hs6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4Tn3RXmlRoxml_7eE4NmFb7BKMW6ZErs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "641883963152-g4m00rq9q2j7vbiua6cv5i9j8uat4hs6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
